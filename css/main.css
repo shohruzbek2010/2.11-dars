@@ -1,0 +1,74 @@
+:root {
+    --red-color: #DC3845;
+    --black-color:black;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    margin: 36px 156px;
+    justify-content: space-between;
+}
+
+.div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+
+}
+
+button {
+   border: none;
+    background-color: transparent;
+}
+
+a {
+    text-decoration: none;
+    color: var(--black-color);
+}
+
+
+
+a:hover{
+    color: var(--red-color);
+}
+
+.shoh {
+    display: flex;
+     gap:16px;
+       
+}
+
+.header-img {
+    display: none;
+   
+}
+
+
+
+/* resposive */
+/* hesder */
+@media (max-width:902px) {
+    .header-img {
+        display: block;
+    }
+
+   
+
+    .div {
+        display: none;
+    }
+}
+/* header end */
+
+
+
+
+/* responsive end */
